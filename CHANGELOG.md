@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.5](https://github.com/espadat-studio/kartei/compare/v2.0.4...v2.0.5) - 2026-11-30
+
+### Other
+
+- *(deps)* update rust crate clap to v4.6.10 ([#112](https://github.com/espadat-studio/kartei/pull/112))
+- *(deps)* update tooling dependencies ([#113](https://github.com/espadat-studio/kartei/pull/113))
+
 ## [2.0.4](https://github.com/espadat-studio/kartei/compare/v2.0.3...v2.0.4) - 2026-11-23
 
 ### Other
