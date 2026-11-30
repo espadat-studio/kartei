@@ -23,7 +23,7 @@ depends = ["check-*"]
 "cargo:cargo-nextest" = "0.9.152"
 "cargo:convco" = "0.7.2"
 "aqua:dprint/dprint" = "0.65.0"
-hk = "2.13.0"
+hk = "2.14.0"
 node = "26.13.1"
 pkl = "0.33.1"
-rust = { version = "1.100.0", components = "clippy,rustfmt" }
+rust = { version = "1.100.1", components = "clippy,rustfmt" }
