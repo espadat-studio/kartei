@@ -20,10 +20,10 @@ alias = "c"
 depends = ["check-*"]
 
 [tools]
-"cargo:cargo-nextest" = "0.9.154"
+"cargo:cargo-nextest" = "0.9.155"
 "cargo:convco" = "0.7.2"
-"aqua:dprint/dprint" = "0.67.1"
-hk = "2.17.0"
-node = "26.15.0"
-pkl = "0.33.1"
-rust = { version = "1.100.1", components = "clippy,rustfmt" }
+"aqua:dprint/dprint" = "0.67.2"
+hk = "2.19.0"
+node = "26.15.1"
+pkl = "0.33.2"
+rust = { version = "1.101.0", components = "clippy,rustfmt" }
