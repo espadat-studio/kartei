@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.6](https://github.com/espadat-studio/kartei/compare/v2.0.5...v2.0.6) - 2026-12-30
+
+### Other
+
+- *(deps)* update rust crate uuid to v1.30.0 ([#121](https://github.com/espadat-studio/kartei/pull/121))
+- *(deps)* update tooling dependencies ([#120](https://github.com/espadat-studio/kartei/pull/120))
+- *(deps)* bump postcss-selector-parser from 6.1.5 to 6.1.6 in /docs ([#119](https://github.com/espadat-studio/kartei/pull/119))
+- *(deps)* bump parse5 and hast-util-from-html in /docs ([#118](https://github.com/espadat-studio/kartei/pull/118))
+- *(deps)* bump semver from 7.8.5 to 7.8.6 in /docs ([#117](https://github.com/espadat-studio/kartei/pull/117))
+- *(deps)* update tooling dependencies ([#116](https://github.com/espadat-studio/kartei/pull/116))
+- *(deps)* update tooling dependencies ([#115](https://github.com/espadat-studio/kartei/pull/115))
+
 ## [2.0.5](https://github.com/espadat-studio/kartei/compare/v2.0.4...v2.0.5) - 2026-11-30
 
 ### Other
